@@ -7,7 +7,7 @@ https://github.com/user-attachments/assets/b065b5df-2d26-4a81-9a2c-b27b5bae4fa3
 
 ## 👀 Link
 
-https://internationales-musikinstitut.de/imd-visual-2025/
+https://internationales-musikinstitut.de/visuals/imd-visual-2025/
 
 ## 🚀 Project Structure
 
