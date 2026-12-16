@@ -2,7 +2,7 @@
 
 Static [Astro](https://astro.build/) site: the animated visual for the IMD Ferienkurse. TypeScript, Alpine.js, GSAP, Three.js (`SVGRenderer`, no WebGL). No backend, no DDEV.
 
-It runs standalone and as an iframe inside the main IMD WordPress site (`../content/themes/imd/templates/fk-animation.php`, wrapped by the `FKAnimationWrapper` Alpine component, which forwards `pointermove` and `scroll:progress` messages). In development the WP site embeds `http://localhost:4321/` if reachable, else `/imd-visual-2025/dist/`.
+It runs standalone and as an iframe inside the main IMD WordPress site (`../../content/themes/site/templates/fk-animation.php`, wrapped by the `FKAnimationWrapper` Alpine component, which forwards `pointermove` and `scroll:progress` messages). In development the WP site embeds `http://localhost:4321/` if reachable, else `/visuals/imd-visual-2025/dist/`.
 
 ## Local development
 
@@ -68,7 +68,7 @@ No type-check, formatter, linter or tests are installed. Don't add them without 
 
 - `.env` file
 - the `deploy` script, and never run `pnpm deploy`
-- the embedding WordPress site outside this folder (`../content/…`)
+- the embedding WordPress site outside `public/visuals/` (`../../content/…`)
 - No commits without explicit request
 - do not edit TODO files
 
